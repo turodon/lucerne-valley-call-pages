@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <title>USA Septic &amp; Drain Cleaning - Draft Call Page</title>
+  <style>:root {
+  --ink: oklch(18% 0.03 160);
+  --muted: oklch(43% 0.03 160);
+  --paper: oklch(96% 0.012 95);
+  --surface: oklch(99% 0.006 95);
+  --line: oklch(83% 0.022 105);
+  --green: oklch(45% 0.13 154);
+  --lime: oklch(88% 0.13 126);
+  --amber: oklch(79% 0.16 88);
+  --red: oklch(55% 0.17 34);
+  --metal: oklch(37% 0.035 215);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    linear-gradient(90deg, oklch(91% 0.012 105) 1px, transparent 1px),
+    linear-gradient(180deg, oklch(91% 0.012 105) 1px, transparent 1px),
+    var(--paper);
+  background-size: 40px 40px;
+  font-family: Avenir Next, Aptos, Segoe UI, system-ui, sans-serif;
+  line-height: 1.42;
+}
+a { color: inherit; }
+.page {
+  width: min(1140px, calc(100% - 28px));
+  margin: 0 auto;
+  padding-bottom: 96px;
+}
+.topbar {
+  min-height: 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 2px solid var(--ink);
+  font-weight: 900;
+  font-size: 0.86rem;
+}
+.topbar span { color: var(--muted); font-weight: 750; }
+.hero {
+  min-height: calc(100vh - 90px);
+  display: grid;
+  gap: clamp(24px, 5vw, 52px);
+  align-items: center;
+  padding: clamp(26px, 5vw, 70px) 0 36px;
+}
+.copy { display: grid; gap: 18px; }
+.badge {
+  display: inline-flex;
+  width: fit-content;
+  padding: 8px 11px;
+  border: 2px solid var(--ink);
+  background: var(--lime);
+  font-size: 0.75rem;
+  font-weight: 950;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+h1 {
+  margin: 0;
+  max-width: 11ch;
+  font-size: clamp(3.05rem, 14vw, 7.7rem);
+  line-height: 0.86;
+  letter-spacing: 0;
+}
+.lead {
+  margin: 0;
+  max-width: 48ch;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 2vw, 1.32rem);
+  font-weight: 700;
+}
+.cta-row { display: flex; flex-wrap: wrap; gap: 11px; }
+.button {
+  min-height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 17px;
+  border: 2px solid var(--ink);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 950;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+.button.primary { background: var(--green); color: oklch(98% 0.01 140); }
+.button.alert { background: var(--amber); }
+.proof-panel {
+  border: 2px solid var(--ink);
+  background: var(--surface);
+  box-shadow: 12px 12px 0 var(--ink);
+  overflow: hidden;
+}
+.draft-strip {
+  padding: 11px 14px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--amber);
+  font-weight: 900;
+  font-size: 0.85rem;
+}
+.photo-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  min-height: 340px;
+  background: var(--ink);
+  gap: 2px;
+}
+.photo {
+  position: relative;
+  min-height: 170px;
+  background: linear-gradient(135deg, oklch(38% 0.05 170), oklch(66% 0.11 102));
+  color: oklch(98% 0.01 100);
+  display: grid;
+  align-content: end;
+  padding: 16px;
+  overflow: hidden;
+}
+.photo:nth-child(2) { background: linear-gradient(135deg, oklch(45% 0.06 215), oklch(78% 0.15 88)); }
+.photo:nth-child(3) { background: linear-gradient(135deg, oklch(31% 0.045 150), oklch(68% 0.11 130)); }
+.photo::before {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border: 2px solid oklch(96% 0.01 100 / 0.52);
+  background:
+    linear-gradient(90deg, transparent 48%, oklch(96% 0.01 100 / 0.26) 48% 52%, transparent 52%),
+    linear-gradient(180deg, transparent 48%, oklch(96% 0.01 100 / 0.26) 48% 52%, transparent 52%);
+}
+.photo strong {
+  position: relative;
+  z-index: 1;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 2px solid var(--ink);
+}
+.fact { padding: 15px; border-right: 2px solid var(--ink); }
+.fact:last-child { border-right: 0; }
+.fact span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.fact strong {
+  display: block;
+  margin-top: 5px;
+  font-size: clamp(1.08rem, 3vw, 1.55rem);
+  line-height: 1;
+}
+section {
+  padding: clamp(34px, 7vw, 74px) 0;
+  border-top: 2px solid var(--ink);
+}
+.section-head { display: grid; gap: 10px; max-width: 690px; margin-bottom: 22px; }
+h2 {
+  margin: 0;
+  font-size: clamp(2rem, 7vw, 4.2rem);
+  line-height: 0.95;
+  letter-spacing: 0;
+}
+.section-head p { margin: 0; color: var(--muted); font-weight: 700; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.tile {
+  min-height: 132px;
+  border: 2px solid var(--ink);
+  background: var(--surface);
+  padding: 15px;
+  display: grid;
+  align-content: space-between;
+  gap: 14px;
+}
+.tile strong { font-size: 1.12rem; line-height: 1.08; }
+.tile span { color: var(--muted); font-weight: 700; font-size: 0.92rem; }
+.quote-box {
+  display: grid;
+  gap: 14px;
+  border: 2px solid var(--ink);
+  background: var(--surface);
+  padding: clamp(18px, 4vw, 30px);
+  box-shadow: 10px 10px 0 var(--ink);
+}
+.fields { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.field {
+  border: 2px solid var(--line);
+  padding: 13px;
+  min-height: 54px;
+  color: var(--muted);
+  background: oklch(97% 0.01 100);
+  font-weight: 800;
+}
+.note {
+  border-left: 8px solid var(--green);
+  background: var(--surface);
+  padding: 18px;
+  max-width: 780px;
+  color: var(--muted);
+  font-weight: 700;
+}
+.sticky {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 10px max(12px, env(safe-area-inset-left)) max(10px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  background: var(--ink);
+  z-index: 10;
+}
+.sticky .button { box-shadow: none; min-height: 50px; }
+@media (min-width: 860px) { .hero { grid-template-columns: 0.86fr 1.14fr; } }
+@media (max-width: 560px) {
+  .facts { grid-template-columns: 1fr; }
+  .fact { border-right: 0; border-bottom: 2px solid var(--ink); }
+  .fact:last-child { border-bottom: 0; }
+  .photo-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+  <div class="page">
+    <nav class="topbar" aria-label="Business details">
+      <strong>USA Septic &amp; Drain Cleaning</strong>
+      <span>Lucerne Valley draft</span>
+    </nav>
+
+    <header class="hero">
+      <div class="copy">
+        <div class="badge">Draft preview - not live</div>
+        <h1>USA Septic &amp; Drain Cleaning</h1>
+        <p class="lead">I am not selling ads; I am fixing the call path for septic jobs so the customer sends the right details first.</p>
+        <div class="cta-row">
+          <a class="button primary" href="tel:+17602175754">Call 760-217-5754</a>
+          <a class="button alert" href="#intake">Request Details</a>
+          <a class="button" href="https://maps.google.com/?q=PO+Box+518%2C+Lucerne+Valley%2C+CA">Open Map</a>
+        </div>
+      </div>
+
+      <aside class="proof-panel" aria-label="Draft page proof">
+        <div class="draft-strip">Owner preview. Starter site is $99. Control-board upgrade is $149. Final photos, hours, reviews, domain, and approved wording get added after yes.</div>
+        <div class="photo-grid">
+          <div class="photo"><strong>Storefront or service truck photo</strong></div>
+          <div class="photo"><strong>Job proof photo</strong></div>
+          <div class="photo"><strong>Owner-approved review</strong></div>
+        </div>
+        <div class="facts">
+          <div class="fact"><span>Category</span><strong>septic and drain service</strong></div>
+          <div class="fact"><span>Offer</span><strong>$99 starter / $149 control board</strong></div>
+          <div class="fact"><span>Source</span><strong>high</strong></div>
+        </div>
+      </aside>
+    </header>
+
+    <section id="services">
+      <div class="section-head">
+        <h2>Service calls this page is built to catch.</h2>
+        <p>These blocks are draft bones. They get replaced with the owner's exact money services once payment and approval are in.</p>
+      </div>
+      <div class="grid">
+        <div class="tile"><strong>Septic pumping</strong><span>One tap to call, map, or send the right detail before the owner wastes time.</span></div>
+            <div class="tile"><strong>Drain cleaning</strong><span>One tap to call, map, or send the right detail before the owner wastes time.</span></div>
+            <div class="tile"><strong>Repairs and maintenance</strong><span>One tap to call, map, or send the right detail before the owner wastes time.</span></div>
+            <div class="tile"><strong>Inspection/certification requests</strong><span>One tap to call, map, or send the right detail before the owner wastes time.</span></div>
+            <div class="tile"><strong>Septic service call page with EN/ES buttons service menu and quote form</strong><span>One tap to call, map, or send the right detail before the owner wastes time.</span></div>
+      </div>
+    </section>
+
+    <section id="intake">
+      <div class="section-head">
+        <h2>Details before the call.</h2>
+        <p>This is the intake version. It tells the customer what to send before the owner has to chase basic info.</p>
+      </div>
+      <div class="quote-box">
+        <div class="fields">
+          <div class="field">Name</div>
+              <div class="field">Phone</div>
+              <div class="field">Service address</div>
+              <div class="field">Urgency</div>
+              <div class="field">Photos or notes</div>
+              <div class="field">Best callback time</div>
+        </div>
+        <a class="button primary" href="tel:+17602175754">Call 760-217-5754</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>What the owner gets.</h2>
+        <p>The starter site is built to be an easy yes. The upgrade adds a simple control board for quotes, calls, and owner follow-up.</p>
+      </div>
+      <div class="grid">
+        <div class="tile"><strong>$99 starter site</strong><span>One-page site with tap-to-call, map, service list, proof photos, hours, and a clean customer action.</span></div>
+        <div class="tile"><strong>$149 control board</strong><span>Starter site plus a lightweight quote/call tracker for requests, follow-ups, and customer notes.</span></div>
+        <div class="tile"><strong>Domain help</strong><span>Pick the name you want. I can help buy and connect the domain; domain cost is separate unless agreed.</span></div>
+        <div class="tile"><strong>Same-day finish</strong><span>After approval, I swap in real photos, hours, reviews, and owner-approved wording.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Final pieces after yes.</h2>
+        <p>Do not overbuild before money. These are the missing owner inputs.</p>
+      </div>
+      <div class="grid">
+        <div class="tile"><strong>Photos</strong><span>Storefront, truck, owner, work examples, or products.</span></div>
+        <div class="tile"><strong>Hours and service area</strong><span>Exact cities/routes, emergency rules, and best callback time.</span></div>
+        <div class="tile"><strong>Reviews</strong><span>Google review link or one owner-approved testimonial.</span></div>
+        <div class="tile"><strong>Domain and publish</strong><span>Choose a domain, approve the final page, then publish.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="note">
+        Pain hypothesis: Septic pumping repair and certification calls need fast trust and clear intake; Spanish route increases value<br>
+        Next action: Call and test owner/dispatcher route
+      </div>
+    </section>
+  </div>
+
+  <nav class="sticky" aria-label="Sticky contact actions">
+    <a class="button primary" href="tel:+17602175754">Call 760-217-5754</a>
+    <a class="button alert" href="#intake">Details</a>
+  </nav>
+</body>
+</html>
